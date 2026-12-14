@@ -4,7 +4,7 @@ import { GoWorkflow } from "react-icons/go";
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen w-full bg-[#030303] text-white overflow-hidden selection:bg-blue-500/30">
+    <div className="relative min-h-screen w-full bg-[#022420] text-white overflow-hidden selection:bg-blue-500/30">
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-purple-600/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 pointer-events-none mix-blend-overlay" />

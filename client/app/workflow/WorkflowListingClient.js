@@ -170,7 +170,7 @@ const WorkflowListingClient = ({ initialWorkflowList }) => {
                           className="absolute inset-0 bg-center bg-cover opacity-60 group-hover:opacity-100 transition-opacity transform group-hover:scale-105 duration-500"
                           style={{ backgroundImage: `url(${work.thumbnail})` }}
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#030303] via-[#030303]/40 to-transparent shadow-[inset_0_-40px_80px_-20px_rgba(0,0,0,0.8)]" />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#022420] via-[#022420]/40 to-transparent shadow-[inset_0_-40px_80px_-20px_rgba(0,0,0,0.8)]" />
                       </>
                     ) : (
                       <div className="absolute inset-0 bg-white/[0.02] group-hover:bg-white/[0.05] transition-colors flex items-center justify-center">
@@ -217,7 +217,7 @@ const WorkflowListingClient = ({ initialWorkflowList }) => {
                     )}
                   </div>
 
-                  <div className="absolute bottom-0 left-0 w-full p-6 pt-12 bg-gradient-to-t from-[#030303] to-transparent flex flex-col gap-1 pointer-events-none">
+                  <div className="absolute bottom-0 left-0 w-full p-6 pt-12 bg-gradient-to-t from-[#022420] to-transparent flex flex-col gap-1 pointer-events-none">
                     <h4 className={`text-base font-black truncate uppercase tracking-tight transition-colors ${work.thumbnail ? "text-white group-hover:text-blue-400" : "text-zinc-300 group-hover:text-white"}`}>
                       {work.name || "Untitled Flow"}
                     </h4>
@@ -250,7 +250,7 @@ const WorkflowListingClient = ({ initialWorkflowList }) => {
           onClick={() => setRenameId(null)}
         >
           <div 
-            className="w-full max-w-sm bg-[#0a0a0a] border border-white/10 rounded-2xl p-8 shadow-2xl animate-in zoom-in-95 duration-300"
+            className="w-full max-w-sm bg-[#03403A] border border-white/10 rounded-2xl p-8 shadow-2xl animate-in zoom-in-95 duration-300"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex flex-col gap-6">
